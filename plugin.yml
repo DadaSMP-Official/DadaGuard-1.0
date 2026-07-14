@@ -1,0 +1,27 @@
+name: DadaGuard
+version: '${project.version}'
+main: it.dadasmp.guard.DadaGuardPlugin
+api-version: '1.20'
+author: DadaSMP
+description: Protezioni regioni stile WorldGuard per DadaSMP.
+depend: [WorldEdit]
+commands:
+  dadaguard:
+    description: Gestisce regioni protette DadaGuard.
+    usage: /dadaguard <create|delete|flag|priority|gui|list|info|world|reload|save>
+    aliases: [dguard, dg]
+    permission: dadaguard.admin
+    permission-message: ""
+permissions:
+  dadaguard.admin:
+    description: Accesso completo a DadaGuard.
+    default: op
+  dadaguard.bypass:
+    description: Permette di bypassare le protezioni.
+    default: op
+  dadaguard.use:
+    description: Permette di vedere lista/info delle regioni.
+    default: op
+  dadaguard.combat.bypass:
+    description: Permette di bypassare combat tag, blocco comandi e morte al quit.
+    default: op
